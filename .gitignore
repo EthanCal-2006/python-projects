@@ -1,0 +1,15 @@
+target/
+build/
+bin/
+node_modules/
+.venv/
+__pycache__/
+.idea/
+*.class
+*.zip
+*.mp4
+local.properties
+.env*
+sftp.json
+db/
+incremental_db/
